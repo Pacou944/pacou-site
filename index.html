@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PACOU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#080808;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%, rgba(132,0,255,.25), transparent 30%),
+    radial-gradient(circle at 80% 20%, rgba(0,255,128,.2), transparent 30%);
+    z-index:-1;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 5%;
+    background:#000;
+    border-bottom:2px solid #2c2c2c;
+}
+
+.logo{
+    font-family:'Permanent Marker',cursive;
+    color:#fff;
+    font-size:2rem;
+    text-shadow:0 0 15px #8a2eff;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.hero h1{
+    font-family:'Permanent Marker',cursive;
+    font-size:8rem;
+    color:white;
+    text-shadow:
+    0 0 10px #8a2eff,
+    0 0 30px #8a2eff,
+    0 0 50px #00ff88;
+}
+
+.hero p{
+    font-size:1.5rem;
+    color:#ccc;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:15px 30px;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.discord{
+    background:#5865F2;
+    color:white;
+}
+
+.kick{
+    background:#53FC18;
+    color:black;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+section{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:80px 0;
+}
+
+.section-title{
+    font-family:'Permanent Marker',cursive;
+    font-size:3rem;
+    color:#fff;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#111;
+    border:2px solid #2a2a2a;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(138,46,255,.25);
+}
+
+.price{
+    font-size:3rem;
+    color:#53FC18;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.news{
+    background:#111;
+    padding:25px;
+    border-radius:15px;
+}
+
+.schedule{
+    background:#111;
+    padding:25px;
+    border-radius:15px;
+}
+
+.community{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.box{
+    background:#111;
+    padding:25px;
+    border-radius:15px;
+}
+
+footer{
+    padding:40px;
+    text-align:center;
+    border-top:1px solid #222;
+    margin-top:50px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">PACOU</div>
+
+    <div class="menu">
+        <a href="#actu">ACTUS</a>
+        <a href="#tarifs">TARIFS</a>
+        <a href="#clips">CLIPS</a>
+        <a href="#planning">PLANNING</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <h1>PACOU</h1>
+
+    <p>La communauté. Le stream. Le délire.</p>
+
+    <div class="buttons">
+
+        <a class="btn discord"
+        href="https://discord.gg/QrC93MfAVZ"
+        target="_blank">
+        Discord
+        </a>
+
+        <a class="btn kick"
+        href="https://kick.com/pacpacou"
+        target="_blank">
+        Kick
+        </a>
+
+    </div>
+
+</section>
+
+<section id="tarifs">
+
+<h2 class="section-title">Mes Prestations</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Pack Photo x10</h3>
+<div class="price">20€</div>
+</div>
+
+<div class="card">
+<h3>Pack Photo x20</h3>
+<div class="price">35€</div>
+</div>
+
+<div class="card">
+<h3>Stream 1h</h3>
+<div class="price">7€</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="clips">
+
+<h2 class="section-title">Clips & Highlights</h2>
+
+<div class="cards">
+
+<div class="card">Best Of PACOU</div>
+<div class="card">Clip #1</div>
+<div class="card">Clip #2</div>
+<div class="card">Clip #3</div>
+
+</div>
+
+</section>
+
+<section id="actu">
+
+<h2 class="section-title">Actualités</h2>
+
+<div class="news">
+
+<p>🔴 Live spécial vendredi 21h</p>
+<br>
+<p>📸 Nouveaux packs photo disponibles</p>
+<br>
+<p>🎮 Événement communauté bientôt</p>
+
+</div>
+
+</section>
+
+<section id="planning">
+
+<h2 class="section-title">Planning</h2>
+
+<div class="schedule">
+
+<h3>Vendredi</h3>
+<h1>21H00</h1>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Communauté</h2>
+
+<div class="community">
+
+<div class="box">
+<h3>Discord</h3>
+<p>Rejoins la Team PACOU</p>
+</div>
+
+<div class="box">
+<h3>Top Viewers</h3>
+<p>À compléter</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="box">
+
+<p>Pour les réservations photos ou streams :</p>
+
+<br>
+
+<a class="btn discord"
+href="https://discord.gg/QrC93MfAVZ">
+Me contacter
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© PACOU - Tous droits réservés
+
+</footer>
+
+</body>
+</html>
